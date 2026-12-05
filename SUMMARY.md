@@ -13,6 +13,7 @@
 - [포인트와 EXP](student/points-and-exp.md)
 - [퀘스트·세계·랭킹·보관함](student/journey.md)
 - [열매상점과 주문](student/store.md)
+- [상품권 코드 등록](student/gift-cards.md)
 - [설정·비밀번호·내 기록](student/settings-and-records.md)
 
 ## 선생님 · 출석부
@@ -29,7 +30,8 @@
 - [학생·계정·포인트](admin/students-and-points.md)
 - [공지·월간계획 게시](admin/announcements-and-plan.md)
 - [열매상점·주문](admin/store-and-orders.md)
-- [성장 활동·믿음원정·운영 기록](admin/operations.md)
+- [상품권 발급과 등록 기록](admin/gift-cards.md)
+- [관제센터·성장 활동·믿음원정](admin/operations.md)
 - [출석부 전체 기능 상세 가이드](attendance-admin/README.md)
 
 ## 도움이 필요할 때

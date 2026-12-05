@@ -1,65 +1,160 @@
 {
-  "generatedAt": "2026-09-17T08:19:58.959Z",
-  "joygrowBaseUrl": "http://127.0.0.1:3117",
-  "attendanceBaseUrl": "http://127.0.0.1:4187",
+  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "joygrowBaseUrl": "https://songrim-point.vercel.app",
+  "attendanceBaseUrl": "https://songrim-attendance.vercel.app",
+  "sources": {
+    "student": "JoyGrow 0.6.33 저장소의 public/pilgrim-review/screens (가상 계정으로 앱에서 직접 촬영한 화면, 390x844)",
+    "admin": "2026-09-17 Playwright 캡처 (JoyGrow 0.4.1 · 출석부 2.71.0) — 이번 환경에서 다시 촬영하지 못함",
+    "teacher": "2026-09-17 Playwright 캡처 (출석부 2.71.0) — 이번 환경에서 다시 촬영하지 못함"
+  },
   "captured": [
-    "student/login.png",
-    "student/home.png",
-    "student/quests.png",
-    "student/world.png",
-    "student/ranking.png",
-    "student/store.png",
-    "student/store-purchase-dialog.png",
-    "student/growth-record.png",
-    "student/settings-dialog.png",
     "student/bible-character.png",
-    "student/password-dialog.png",
-    "student/desktop-home.png",
-    "student/desktop-quests.png",
-    "student/desktop-world.png",
-    "student/desktop-ranking.png",
-    "student/desktop-growth-record.png",
     "student/error-retry.png",
-    "admin/login.png",
+    "student/gift-card.png",
+    "student/growth-record.png",
+    "student/home.png",
+    "student/point-notice.png",
+    "student/quests.png",
+    "student/ranking.png",
+    "student/settings-dialog.png",
+    "student/store-purchase-dialog.png",
+    "student/store.png",
+    "student/story-scene.png",
+    "student/world.png",
+    "admin/attendance-account-settings.png",
+    "admin/attendance-accounts.png",
+    "admin/attendance-all-menu.png",
+    "admin/attendance-birthdays.png",
+    "admin/attendance-control.png",
+    "admin/attendance-duty.png",
+    "admin/attendance-finance.png",
+    "admin/attendance-google-sheet.png",
+    "admin/attendance-home.png",
+    "admin/attendance-integrity.png",
+    "admin/attendance-long-term.png",
+    "admin/attendance-messages.png",
+    "admin/attendance-ministry.png",
+    "admin/attendance-new-family.png",
+    "admin/attendance-ourclass.png",
+    "admin/attendance-pastoral.png",
+    "admin/attendance-search.png",
+    "admin/attendance-students.png",
+    "admin/attendance-sunday-report.png",
+    "admin/attendance-trash.png",
+    "admin/audit-log.png",
+    "admin/control-center.png",
     "admin/dashboard.png",
-    "admin/students.png",
+    "admin/faith-adventure.png",
+    "admin/growth-activities.png",
+    "admin/login.png",
+    "admin/policy.png",
+    "admin/store.png",
     "admin/student-add-dialog.png",
     "admin/student-edit-dialog.png",
     "admin/student-points-dialog.png",
-    "admin/control-center.png",
-    "admin/growth-activities.png",
-    "admin/store.png",
-    "admin/faith-adventure.png",
-    "admin/policy.png",
-    "admin/audit-log.png",
-    "teacher/login.png",
-    "teacher/home.png",
-    "teacher/attendance.png",
-    "teacher/joygrow.png",
-    "teacher/stats.png",
+    "admin/students.png",
     "teacher/account-settings.png",
-    "teacher/support-praise.png",
-    "admin/attendance-home.png",
-    "admin/attendance-ourclass.png",
-    "admin/attendance-ministry.png",
-    "admin/attendance-students.png",
-    "admin/attendance-sunday-report.png",
-    "admin/attendance-all-menu.png",
-    "admin/attendance-control.png",
-    "admin/attendance-finance.png",
-    "admin/attendance-birthdays.png",
-    "admin/attendance-duty.png",
-    "admin/attendance-new-family.png",
-    "admin/attendance-messages.png",
-    "admin/attendance-accounts.png",
-    "admin/attendance-long-term.png",
-    "admin/attendance-google-sheet.png",
-    "admin/attendance-integrity.png",
-    "admin/attendance-trash.png",
-    "admin/attendance-pastoral.png",
-    "admin/attendance-search.png",
-    "admin/attendance-account-settings.png",
-    "teacher/approval-pending.png"
+    "teacher/approval-pending.png",
+    "teacher/attendance.png",
+    "teacher/home.png",
+    "teacher/joygrow.png",
+    "teacher/login.png",
+    "teacher/stats.png",
+    "teacher/support-praise.png"
   ],
-  "skipped": []
+  "replaced": [
+    {
+      "file": "student/home.png",
+      "source": "public/pilgrim-review/screens/home.webp"
+    },
+    {
+      "file": "student/quests.png",
+      "source": "public/pilgrim-review/screens/quests.webp"
+    },
+    {
+      "file": "student/world.png",
+      "source": "public/pilgrim-review/screens/world.webp"
+    },
+    {
+      "file": "student/ranking.png",
+      "source": "public/pilgrim-review/screens/ranking.webp"
+    },
+    {
+      "file": "student/store.png",
+      "source": "public/pilgrim-review/screens/shop.webp"
+    },
+    {
+      "file": "student/store-purchase-dialog.png",
+      "source": "public/pilgrim-review/screens/purchase.webp"
+    },
+    {
+      "file": "student/growth-record.png",
+      "source": "public/pilgrim-review/screens/growth.webp"
+    },
+    {
+      "file": "student/bible-character.png",
+      "source": "public/pilgrim-review/screens/character-selector.webp"
+    },
+    {
+      "file": "student/settings-dialog.png",
+      "source": "public/pilgrim-review/screens/settings.webp"
+    },
+    {
+      "file": "student/gift-card.png",
+      "source": "public/pilgrim-review/screens/gift.webp"
+    },
+    {
+      "file": "student/point-notice.png",
+      "source": "public/pilgrim-review/screens/point-notice.webp"
+    },
+    {
+      "file": "student/story-scene.png",
+      "source": "public/pilgrim-review/screens/story-scene.webp"
+    }
+  ],
+  "removed": [
+    {
+      "file": "student/login.png",
+      "reason": "로그인 화면이 JoyGlow 이름과 관리자 로그인 패널로 바뀌어 이전 캡처가 화면과 다름"
+    },
+    {
+      "file": "student/password-dialog.png",
+      "reason": "비밀번호 변경 대화상자 디자인이 바뀌어 이전 캡처가 화면과 다름"
+    },
+    {
+      "file": "student/desktop-home.png",
+      "reason": "PC 홈 구성이 바뀌어 이전 캡처가 화면과 다름"
+    },
+    {
+      "file": "student/desktop-quests.png",
+      "reason": "PC 홈 구성이 바뀌어 이전 캡처가 화면과 다름"
+    },
+    {
+      "file": "student/desktop-world.png",
+      "reason": "PC 홈 구성이 바뀌어 이전 캡처가 화면과 다름"
+    },
+    {
+      "file": "student/desktop-ranking.png",
+      "reason": "PC 홈 구성이 바뀌어 이전 캡처가 화면과 다름"
+    },
+    {
+      "file": "student/desktop-growth-record.png",
+      "reason": "PC 홈 구성이 바뀌어 이전 캡처가 화면과 다름"
+    }
+  ],
+  "skipped": [
+    {
+      "scope": "joygrow-local",
+      "reason": "이 작업 환경(Linux 컨테이너)에서는 Next.js 16의 네이티브 컴파일러(@next/swc)를 dlopen할 때 SIGBUS로 종료되어 `next dev`/`next build`가 실행되지 않았습니다. 학생·관리자 화면은 저장소에 들어 있는 0.6.33 검토용 캡처로 대체했습니다."
+    },
+    {
+      "scope": "attendance-authenticated",
+      "reason": "출석부는 Vite 개발 서버로 실행되고 화면이 열렸지만(200), 기존 문서용 픽스처(scripts/capture-screenshots.mjs의 Supabase 가짜 응답)가 3.2.109의 시작 화면을 통과하지 못해 '불러오는 중'에서 멈췄습니다. 앱이 새로 요구하는 서버 함수(/.netlify/functions/...) 응답 형식을 재현하지 못한 것이 원인입니다."
+    },
+    {
+      "scope": "attendance-login",
+      "reason": "로그인 뒤 화면을 열려면 문서 촬영 전용 DEMO 계정(비밀번호 포함)이 필요합니다. 운영 계정은 사용하지 않았습니다."
+    }
+  ],
+  "checkedAt": "2026-12-06"
 }
