@@ -12,7 +12,6 @@
     "student/error-retry.png",
     "student/gift-card.png",
     "student/growth-record.png",
-    "student/home.png",
     "student/point-notice.png",
     "student/quests.png",
     "student/ranking.png",
@@ -20,6 +19,7 @@
     "student/store-purchase-dialog.png",
     "student/store.png",
     "student/story-scene.png",
+    "student/vault.png",
     "student/world.png",
     "admin/attendance-account-settings.png",
     "admin/attendance-accounts.png",
@@ -63,10 +63,6 @@
     "teacher/support-praise.png"
   ],
   "replaced": [
-    {
-      "file": "student/home.png",
-      "source": "public/pilgrim-review/screens/home.webp"
-    },
     {
       "file": "student/quests.png",
       "source": "public/pilgrim-review/screens/quests.webp"
@@ -140,9 +136,17 @@
     {
       "file": "student/desktop-growth-record.png",
       "reason": "PC 홈 구성이 바뀌어 이전 캡처가 화면과 다름"
+    },
+    {
+      "file": "student/home.png",
+      "reason": "저장소의 검토용 캡처(0.6.2x)가 r101 이후의 '빛의 들판' 홈과 달라 화면과 맞지 않음. 이 환경에서 Next.js를 실행할 수 없어 새로 촬영하지 못했다."
     }
   ],
   "skipped": [
+    {
+      "scope": "student-home",
+      "reason": "현재 학생 홈(빛의 들판, r101 0.6.30 이후)은 저장소의 pilgrim-review 캡처(0.6.2x 로비 화면)와 구성이 다르다. Next.js를 이 환경에서 실행할 수 없어 새 화면을 촬영하지 못해 홈 이미지는 넣지 않았다."
+    },
     {
       "scope": "joygrow-local",
       "reason": "이 작업 환경(Linux 컨테이너)에서는 Next.js 16의 네이티브 컴파일러(@next/swc)를 dlopen할 때 SIGBUS로 종료되어 `next dev`/`next build`가 실행되지 않았습니다. 학생·관리자 화면은 저장소에 들어 있는 0.6.33 검토용 캡처로 대체했습니다."
