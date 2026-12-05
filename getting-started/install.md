@@ -4,8 +4,13 @@
 
 | 앱 | 주소 | 주 사용자 |
 |---|---|---|
-| 송림소년부 출석부 | [songrim-attendance.netlify.app](https://songrim-attendance.netlify.app) | 선생님·관리자 |
-| JoyGrow | [songrim-point.netlify.app](https://songrim-point.netlify.app/student/login) | 학생·관리자 |
+| 송림소년부 출석부 | [songrim-attendance.vercel.app](https://songrim-attendance.vercel.app) | 선생님·관리자 |
+| JoyGrow (학생 화면 이름 JoyGlow) | [songrim-point.vercel.app/student/login](https://songrim-point.vercel.app/student/login) | 학생 |
+| JoyGrow 관리자 | [songrim-point.vercel.app/admin/login](https://songrim-point.vercel.app/admin/login) | 총관리자 |
+
+## 예전 주소를 즐겨찾기에 둔 경우
+
+2026년 11월에 두 앱이 Vercel로 옮겨졌습니다. 예전 Netlify 주소(`songrim-attendance.netlify.app`, `songrim-point.netlify.app`)를 열면 새 주소로 자동 연결되므로 기록은 그대로입니다. 다만 설치한 앱 아이콘이 예전 주소를 가리키고 있다면, 새 주소로 한 번 더 열어 홈 화면에 다시 추가하는 편이 안전합니다.
 
 ## 설치할 수 있는 브라우저
 

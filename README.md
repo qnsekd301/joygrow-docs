@@ -4,10 +4,11 @@
 
 | 내가 하려는 일 | 사용할 곳 | 먼저 읽을 페이지 |
 |---|---|---|
-| 우리 반 출석·결석을 기록하고 공지·월간계획을 확인하기 | [송림소년부 출석부](https://songrim-attendance.netlify.app) | [선생님 시작하기](teacher/README.md) |
-| 내 포인트·퀘스트를 보고 열매상점을 이용하기 | [JoyGrow](https://songrim-point.netlify.app/student/login) | [학생 로그인과 홈](student/README.md) |
-| 학생·포인트·상품·이벤트를 관리하기 | 출석부 또는 JoyGrow 관리자 화면 | [관리자 시작하기](admin/README.md) |
+| 우리 반 출석·결석을 기록하고 공지·월간계획을 확인하기 | [송림소년부 출석부](https://songrim-attendance.vercel.app) | [선생님 시작하기](teacher/README.md) |
+| 내 포인트·퀘스트를 보고 열매상점을 이용하기 | [JoyGrow (학생 화면 이름 JoyGlow)](https://songrim-point.vercel.app/student/login) | [학생 로그인과 홈](student/README.md) |
+| 학생·포인트·상품·상품권·이벤트를 관리하기 | 출석부 또는 JoyGrow 관리자 화면 | [관리자 시작하기](admin/README.md) |
 | 반을 맡지 않고 담당 부서 학생을 칭찬하기 | 출석부의 `칭찬` | [칭찬 지원 선생님](teacher/support-teacher.md) |
+| 받은 상품권 코드로 포인트를 받기 | JoyGrow `상품권` | [상품권 코드 등록](student/gift-cards.md) |
 | 문제가 생겼을 때 원인 찾기 | 각 앱의 현재 화면 | [문제 해결](help/README.md) |
 
 ## 처음이라면 이 순서대로
@@ -24,4 +25,13 @@
 
 학생 화면은 결과를 보는 곳이고, 선생님·관리자 화면은 확인한 사실을 기록하는 곳입니다. 포인트를 맞추기 위해 출석 사실을 바꾸지 않습니다.
 
-> 이 설명서는 2026년 9월 운영 화면을 기준으로 합니다. 지급 포인트나 주간 제한은 관리자가 바꿀 수 있으므로 실제 지급 직전에는 화면에 표시된 값을 최종 확인하세요. 카드용 QR·고유번호 등록 기능은 아직 운영 기능이 아니며 이 설명서의 사용 절차에 포함하지 않았습니다.
+## 2026년 12월에 달라진 것
+
+- **학생 화면의 이름이 JoyGlow입니다.** 앱 안쪽 이름과 주소는 그대로 JoyGrow(`songrim-point`)이고, 출석부의 메뉴 이름도 `JoyGrow`입니다.
+- **학생 홈이 한 장면의 게임 화면으로 정리되었습니다.** 홈에서 이번 주 할 일이 `빛`으로 보이고, 그 빛을 성경 인물에게 주면 인물이 자랍니다. 아래 [학생 홈](student/README.md)에서 자세히 설명합니다.
+- **상품권 코드 등록**이 운영 기능이 되었습니다. 받은 카드의 5~6자리 코드를 학생이 직접 넣습니다. [상품권 코드 등록](student/gift-cards.md)
+- **주일보고가 주일 오후 2시에 자동 제출**됩니다. 손으로 누르는 `송림소년부로 바로 제출`도 그대로 있습니다. [주일보고](attendance-admin/sunday-report.md)
+- **2026년 11월 15일 주일부터 모든 주일은 '기본 결석'으로 시작**합니다. 키오스크에 입력하거나 선생님이 출석으로 바꾼 학생만 출석입니다. [출석 입력](attendance-admin/attendance.md)
+- **주소가 Vercel로 옮겨졌습니다.** `songrim-attendance.netlify.app`, `songrim-point.netlify.app`은 새 주소로 자동 연결됩니다. [앱 접속·설치](getting-started/install.md)
+
+> 이 설명서는 2026년 12월 6일 기준, JoyGrow `0.6.33`(릴리스 104)과 출석부 `3.2.109`(빌드 349)의 화면과 코드를 기준으로 합니다. 지급 포인트나 주간 제한은 관리자가 바꿀 수 있으므로 실제 지급 직전에는 화면에 표시된 값을 최종 확인하세요.
